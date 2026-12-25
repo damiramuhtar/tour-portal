@@ -14,4 +14,10 @@ public class RouteService {
     public void add(Tour tour) { tours.add(tour); }
 
     public List<Tour> getAll() { return new ArrayList<>(tours); }
+
+    public List<Tour> filterBySeason(String season) {
+        return tours.stream()
+                .filter(t -> t.getSeason().equalsIgnoreCase(season))
+                .collect(Collectors.toList());
+    }
 }
