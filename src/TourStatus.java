@@ -1,3 +1,4 @@
 public enum TourStatus {
-    PLANNED
+    PLANNED,
+    ARCHIVED
 }
