@@ -14,4 +14,11 @@ public class Tour {
 
     public String getName() { return name; }
     public String getSeason() { return season; }
+
+    private int durationDays = 1;
+    public int getDurationDays() { return durationDays; }
+    public void setDurationDays(int days) {
+        if (days < 1) throw new IllegalArgumentException("days < 1");
+        this.durationDays = days;
+    }
 }
