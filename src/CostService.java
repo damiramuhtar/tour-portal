@@ -1,7 +1,7 @@
 import java.math.BigDecimal;
 
 public class CostService {
-    public BigDecimal calculateRouteCost(Tour tour) {
-        return tour.getPrice();
+    public BigDecimal calculateRouteCost(Tour tour, BigDecimal transportCost) {
+        return tour.getPrice().add(transportCost);
     }
 }
